@@ -1,0 +1,184 @@
+<style>
+        /* ---------- Colors (change them here in one place) ---------- */
+        :root {
+            --navy: #14285a;
+            --navy-light: #e8ecf7;
+            --amber: #e8a317;
+            --paper: #f4f5f9;
+            --text: #1f2430;
+            --border: #c9cfe0;
+        }
+
+        /* ---------- Page ---------- */
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 24px 16px;
+            background: var(--paper);
+            color: var(--text);
+            font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+            line-height: 1.65;
+        }
+
+        .page {
+            max-width: 860px;
+            margin: 0 auto;
+            background: #ffffff;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        main {
+            padding: 8px 32px 32px;
+        }
+
+        /* ---------- Header banner ---------- */
+        header {
+            background: var(--navy);
+            color: #ffffff;
+            padding: 32px;
+            border-bottom: 6px solid var(--amber);
+        }
+
+        header h1 {
+            margin: 0 0 6px;
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: 2.2rem;
+            letter-spacing: 0.5px;
+        }
+
+        header h2 {
+            margin: 0;
+            font-size: 1.05rem;
+            font-weight: 400;
+            color: #d7ddf0;
+        }
+
+        header h2:last-child {
+            margin-top: 10px;
+            font-weight: 600;
+            color: var(--amber);
+        }
+
+        /* ---------- Headings and text ---------- */
+        main h2 {
+            margin: 32px 0 12px;
+            padding-left: 12px;
+            border-left: 5px solid var(--amber);
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: 1.4rem;
+            color: var(--navy);
+        }
+
+        p {
+            max-width: 70ch;
+            margin: 0 0 12px;
+        }
+
+        hr {
+            border: none;
+            height: 1px;
+            background: var(--border);
+            margin: 24px 0 0;
+        }
+
+        /* ---------- Lists ---------- */
+        ul {
+            margin: 0 0 12px;
+            padding-left: 24px;
+        }
+
+        li {
+            margin-bottom: 4px;
+        }
+
+        li::marker {
+            color: var(--amber);
+        }
+
+        ul ul {
+            margin-top: 4px;
+            list-style-type: circle;
+        }
+
+        /* ---------- Tables ---------- */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 12px 0 8px;
+            font-size: 0.95rem;
+        }
+
+        th, td {
+            padding: 10px 14px;
+            border: 1px solid var(--border);
+            text-align: left;
+        }
+
+        th {
+            background: var(--navy);
+            color: #ffffff;
+            font-weight: 600;
+        }
+
+        tbody tr:nth-child(even) td {
+            background: #f8f9fc;
+        }
+
+        tbody tr:hover td {
+            background: var(--navy-light);
+        }
+
+        /* Title row of the result table */
+        .result-table .table-title {
+            background: var(--amber);
+            color: #2b1d00;
+            font-weight: 700;
+            text-align: center;
+            font-size: 1.05rem;
+        }
+
+        /* Number columns */
+        .result-table td:not(:first-child),
+        .result-table th:not(:first-child) {
+            text-align: center;
+        }
+
+        /* Grand Total and Result rows */
+        .result-table .total-row td {
+            background: var(--navy-light);
+            font-weight: 700;
+        }
+
+        .pass {
+            color: #1b7a3d;
+            font-weight: 700;
+        }
+
+        /* Timetable */
+        .timetable td:first-child {
+            font-weight: 600;
+            color: var(--navy);
+        }
+
+        /* ---------- Small screens ---------- */
+        @media (max-width: 600px) {
+            header, main {
+                padding-left: 18px;
+                padding-right: 18px;
+            }
+
+            header h1 {
+                font-size: 1.6rem;
+            }
+
+            table {
+                display: block;
+                overflow-x: auto;
+            }
+        }
+    </style> 
