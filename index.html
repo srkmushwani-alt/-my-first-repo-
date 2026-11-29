@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Information Page</title>
+    <style>
+        /* ---------- Colors (change them here in one place) ---------- */
+        :root {
+            --navy: #14285a;
+            --navy-light: #e8ecf7;
+            --amber: #e8a317;
+            --paper: #f4f5f9;
+            --text: #1f2430;
+            --border: #c9cfe0;
+        }
+
+        /* ---------- Page ---------- */
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 24px 16px;
+            background: var(--paper);
+            color: var(--text);
+            font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+            line-height: 1.65;
+        }
+
+        .page {
+            max-width: 860px;
+            margin: 0 auto;
+            background: #ffffff;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        main {
+            padding: 8px 32px 32px;
+        }
+
+        /* ---------- Header banner ---------- */
+        header {
+            background: var(--navy);
+            color: #ffffff;
+            padding: 32px;
+            border-bottom: 6px solid var(--amber);
+        }
+
+        header h1 {
+            margin: 0 0 6px;
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: 2.2rem;
+            letter-spacing: 0.5px;
+        }
+
+        header h2 {
+            margin: 0;
+            font-size: 1.05rem;
+            font-weight: 400;
+            color: #d7ddf0;
+        }
+
+        header h2:last-child {
+            margin-top: 10px;
+            font-weight: 600;
+            color: var(--amber);
+        }
+
+        /* ---------- Headings and text ---------- */
+        main h2 {
+            margin: 32px 0 12px;
+            padding-left: 12px;
+            border-left: 5px solid var(--amber);
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: 1.4rem;
+            color: var(--navy);
+        }
+
+        p {
+            max-width: 70ch;
+            margin: 0 0 12px;
+        }
+
+        a {
+            color: var(--navy);
+            font-weight: 600;
+            text-decoration: none;
+            border-bottom: 2px solid var(--amber);
+        }
+
+        a:hover {
+            background: var(--navy-light);
+        }
+
+        hr {
+            border: none;
+            height: 1px;
+            background: var(--border);
+            margin: 24px 0 0;
+        }
+
+        /* ---------- Lists ---------- */
+        ul {
+            margin: 0 0 12px;
+            padding-left: 24px;
+        }
+
+        li {
+            margin-bottom: 4px;
+        }
+
+        li::marker {
+            color: var(--amber);
+        }
+
+        ul ul {
+            margin-top: 4px;
+            list-style-type: circle;
+        }
+
+        /* ---------- Tables ---------- */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 12px 0 8px;
+            font-size: 0.95rem;
+        }
+
+        th, td {
+            padding: 10px 14px;
+            border: 1px solid var(--border);
+            text-align: left;
+        }
+
+        th {
+            background: var(--navy);
+            color: #ffffff;
+            font-weight: 600;
+        }
+
+        tbody tr:nth-child(even) td {
+            background: #f8f9fc;
+        }
+
+        tbody tr:hover td {
+            background: var(--navy-light);
+        }
+
+        /* Title row of the result table */
+        .result-table .table-title {
+            background: var(--amber);
+            color: #2b1d00;
+            font-weight: 700;
+            text-align: center;
+            font-size: 1.05rem;
+        }
+
+        /* Number columns */
+        .result-table td:not(:first-child),
+        .result-table th:not(:first-child) {
+            text-align: center;
+        }
+
+        /* Grand Total and Result rows */
+        .result-table .total-row td {
+            background: var(--navy-light);
+            font-weight: 700;
+        }
+
+        .pass {
+            color: #1b7a3d;
+            font-weight: 700;
+        }
+
+        /* Timetable */
+        .timetable td:first-child {
+            font-weight: 600;
+            color: var(--navy);
+        }
+
+        /* ---------- Small screens ---------- */
+        @media (max-width: 600px) {
+            header, main {
+                padding-left: 18px;
+                padding-right: 18px;
+            }
+
+            header h1 {
+                font-size: 1.6rem;
+            }
+
+            table {
+                display: block;
+                overflow-x: auto;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="page">
+        <header>
+            <h1>FAST-NUCES Peshawar</h1>
+            <h2>Department of Computer Science</h2>
+            <h2>Student Information Page</h2>
+        </header>
+
+        <main>
+            <p>
+                Welcome to the student information page. This page shows basic HTML elements
+                such as headings, paragraphs, unordered lists, and tables styled with CSS.
+            </p>
+
+            <hr>
+
+            <h2>About Me</h2>
+            <p>
+                My name is Raees Ahmad Shah. I am a student of BS Computer Science. I like programming,
+                reading books, and playing cricket.
+            </p>
+
+            <h2>My Hobbies</h2>
+            <ul>
+                <li>Programming</li>
+                <li>Reading Books</li>
+                <li>Playing Cricket</li>
+                <li>Traveling</li>
+            </ul>
+
+            <h2>Subjects I Am Studying</h2>
+            <ul>
+                <li>Data Structures</li>
+                <li>Artificial Intelligence</li>
+                <li>Database Systems</li>
+                <li>Web Engineering
+                    <ul>
+                        <li>HTML</li>
+                        <li>CSS</li>
+                        <li>JavaScript</li>
+                    </ul>
+                </li>
+            </ul>
+
+            <h2>Semester Result</h2>
+            <p>The table below shows the marks of the current semester.</p>
+
+            <table class="result-table">
+                <thead>
+                    <tr>
+                        <td colspan="4" class="table-title">Semester Result - Fall 2026</td>
+                    </tr>
+                    <tr>
+                        <th>Subject</th>
+                        <th>Mid Term</th>
+                        <th>Final Term</th>
+                        <th>Total</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Data Structures</td>
+                        <td>25</td>
+                        <td>45</td>
+                        <td>70</td>
+                    </tr>
+                    <tr>
+                        <td>Artificial Intelligence</td>
+                        <td>28</td>
+                        <td>50</td>
+                        <td>78</td>
+                    </tr>
+                    <tr>
+                        <td>Database Systems</td>
+                        <td>22</td>
+                        <td>40</td>
+                        <td>62</td>
+                    </tr>
+                    <tr class="total-row">
+                        <td>Grand Total</td>
+                        <td></td>
+                        <td></td>
+                        <td>210</td>
+                    </tr>
+                    <tr class="total-row">
+                        <td>Result</td>
+                        <td></td>
+                        <td class="pass">Pass</td>
+                        <td></td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h2>Weekly Timetable</h2>
+            <table class="timetable">
+                <thead>
+                    <tr>
+                        <th>Day</th>
+                        <th>8:00 - 9:30</th>
+                        <th>9:30 - 11:00</th>
+                        <th>11:00 - 12:30</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Monday</td>
+                        <td>Data Structures</td>
+                        <td>AI Lab</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Tuesday</td>
+                        <td>Database Systems</td>
+                        <td>Web Engineering</td>
+                        <td>Free</td>
+                    </tr>
+                    <tr>
+                        <td>Wednesday</td>
+                        <td>Holiday</td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h2>GitHub Repository</h2>
+            <p>
+                View the source code and updates for this project on GitHub: 
+                <a href="https://github.com/srkmushwani-alt/-my-first-repo-/tree/feature-update" target="_blank" rel="noopener noreferrer">
+                    srkmushwani-alt/-my-first-repo- (feature-update)
+                </a>
+            </p>
+
+            <h2>Contact</h2>
+            <p>For any query, contact the department office during working hours.</p>
+        </main>
+    </div>
+
+</body>
+</html>
